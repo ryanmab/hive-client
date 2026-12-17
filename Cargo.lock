@@ -40,11 +40,11 @@ checksum = "c08606f8c3cbf4ce6ec8e28fb0014a2c086708fe954eaa885384a6165172e7e8"
 
 [[package]]
 name = "aws-cognito-srp"
-version = "0.2.5"
+version = "0.2.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bdc664bab60cfb4f4c7927db8842f47ddb76ab95d8bf7dc3b294e0203351d861"
+checksum = "076cfbccdabb6d1fea04deb37e9e4222274fee8be87b73c8c258f55df24bba77"
 dependencies = [
- "base64 0.22.1",
+ "base64 0.23.1",
  "chrono",
  "digest 0.11.3",
  "hex",
